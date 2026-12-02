@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Vale — a tiny gardening game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>🌱 Verdant Vale</h1>
+    <div class="stat">🪙 <b id="coins">0</b> coins</div>
+    <div class="stat" id="dayLabel">Day 1</div>
+    <div class="stat" id="seasonLabel">Spring</div>
+    <button id="endDay">🌙 End Day (N)</button>
+  </header>
+
+  <div id="calendar" aria-label="Season calendar"></div>
+  <div id="seasonTip"></div>
+
+  <main>
+    <section id="fieldWrap">
+      <canvas id="field" width="740" height="500"></canvas>
+      <div id="message">Welcome to your vale. Plant a seed, water it, sleep, harvest.</div>
+    </section>
+
+    <aside id="panel">
+      <div id="handBox">
+        <div class="handTitle">IN HAND</div>
+        <div id="handItem">🌱 Seeds</div>
+      </div>
+
+      <h2>Tools</h2>
+      <div class="toolRow">
+        <button class="tool" data-tool="plant">🌱 Plant <span class="key">1</span></button>
+        <button class="tool" data-tool="water">🚿 Watering Can <span class="key">2</span></button>
+        <button class="tool" data-tool="harvest">🧺 Harvest <span class="key">3</span></button>
+      </div>
+
+      <h2>Seed Pouch <small>(click a seed, then a bed)</small></h2>
+      <div id="seedList"></div>
+
+      <h2>Harvest Basket</h2>
+      <div id="basketList"></div>
+      <button id="sellAll">Sell all harvest</button>
+
+      <h2>How to play</h2>
+      <p class="help">Click a bed to use the tool in hand. Water fills soil to 3 drops;
+      soil dries 1 drop each night and watered crops grow fast, dry crops creep.
+      Each season favours two crops: they grow 60% faster and sell for 30% more.
+      Keys: 1/2/3 tools, Q/W/E/R/T/Y pick a seed, B buys the picked seed, N ends the day.</p>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

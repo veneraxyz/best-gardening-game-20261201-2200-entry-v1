@@ -1,0 +1,42 @@
+/* Verdant Vale — warm earth palette, beds are the hero. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, 'Segoe UI', sans-serif; background: #2e4a22; color: #21300f; }
+#app { max-width: 1240px; margin: 0 auto; padding: 8px 12px; }
+header { display: flex; align-items: center; gap: 12px; background: #f7ecd2; border: 3px solid #6d4a26; border-radius: 12px; padding: 4px 12px; }
+header h1 { font-size: 20px; margin: 0; color: #38611f; }
+.stat { background: #fff8e6; border: 2px solid #c9a86a; border-radius: 8px; padding: 3px 9px; font-size: 14px; }
+#endDay { margin-left: auto; background: #38611f; color: #fff; border: 0; border-radius: 8px; padding: 9px 16px; font-size: 15px; font-weight: 700; cursor: pointer; }
+#endDay:hover { background: #4c8a2e; }
+#calendar { display: flex; gap: 3px; margin-top: 6px; }
+.calDay { flex: 1; text-align: center; font-size: 10px; padding: 3px 0 2px; border-radius: 6px 6px 0 0; color: #21300f; border: 1px solid rgba(0,0,0,0.25); border-bottom: 0; }
+.calDay.today { outline: 3px solid #fff; font-weight: 800; font-size: 11px; }
+.calDay.past { opacity: 0.45; }
+#seasonTip { background: #f7ecd2; border: 1px solid #c9a86a; border-top: 0; border-radius: 0 0 8px 8px; padding: 3px 10px; font-size: 12.5px; }
+main { display: flex; gap: 12px; margin-top: 8px; align-items: flex-start; }
+#fieldWrap { background: #f7ecd2; border: 3px solid #6d4a26; border-radius: 12px; padding: 8px; }
+#field { display: block; border-radius: 8px; cursor: pointer; }
+#message { margin-top: 6px; background: #fff8e6; border: 2px solid #c9a86a; border-radius: 8px; padding: 5px 10px; font-size: 13.5px; font-weight: 600; min-height: 20px; }
+#panel { flex: 1; min-width: 300px; background: #f7ecd2; border: 3px solid #6d4a26; border-radius: 12px; padding: 8px 14px 12px; }
+#panel h2 { font-size: 14.5px; margin: 6px 0 3px; color: #38611f; }
+#panel h2 small { color: #7a6a45; font-weight: 400; font-size: 12px; }
+#handBox { display: flex; align-items: center; gap: 12px; background: #dff2ff; border: 3px solid #1f9e9a; border-radius: 10px; padding: 4px 12px; }
+.handTitle { font-size: 11px; font-weight: 800; letter-spacing: 1px; color: #157a76; }
+#handItem { font-size: 19px; font-weight: 800; }
+.toolRow { display: flex; gap: 6px; flex-wrap: wrap; }
+button.tool { background: #fff8e6; border: 2px solid #c9a86a; border-radius: 8px; padding: 7px 10px; font-size: 14px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+button.tool.active { background: #1f9e9a; color: #fff; border-color: #157a76; }
+.key { background: rgba(0,0,0,0.15); border-radius: 4px; padding: 0 5px; font-size: 11px; }
+.seedRow, .basketRow { display: flex; align-items: center; gap: 7px; background: #fff8e6; border: 2px solid #c9a86a; border-radius: 8px; padding: 2px 7px; margin-bottom: 4px; font-size: 13px; }
+.seedRow .grow { white-space: nowrap; }
+.seedRow button { white-space: nowrap; }
+.seedRow b { white-space: nowrap; }
+.seedRow.active { border-color: #38611f; background: #e4f4cf; }
+.seedRow.favoured { background: #fdf0b8; border-color: #d9a514; }
+.favTag { background: #ffd94d; color: #7a5200; border: 1px solid #a8740a; border-radius: 6px; padding: 0 5px; font-size: 10.5px; font-weight: 800; white-space: nowrap; }
+.seedRow .dot { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+.seedRow button, #sellAll { background: #38611f; color: #fff; border: 0; border-radius: 6px; padding: 5px 9px; font-weight: 700; cursor: pointer; }
+.seedRow button:disabled { background: #a9a08a; cursor: default; }
+.seedRow .grow { margin-left: auto; text-align: right; }
+#sellAll { width: 100%; padding: 8px; font-size: 14px; margin-top: 2px; }
+.empty { font-size: 13px; color: #7a6a45; font-style: italic; }
+.help { font-size: 11px; line-height: 1.3; margin: 0; color: #8a7a55; }
